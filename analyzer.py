@@ -11,4 +11,11 @@ def square_calculate(num):
 def cube_calculate(num):
     cube=num**3
     print("cube of the number is:  ",cube)    
+def main():
+    num=int(input("enter the number:  "))
 
+    display(num)
+    even_odd(num)
+    square_calculate(num)
+    cube_calculate(num)
+    
