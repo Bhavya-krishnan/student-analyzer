@@ -5,8 +5,10 @@ def even_odd(num):
         print("number is even")
     else:
         print("number is odd")
-def square(num):
-    sqr=num**2
-    print("square of the number is:  ",sqr)
-    
+def square_calculate(num):
+    square=num**2
+    print("square of the number is:  ",square)
+def cube_calculate(num):
+    cube=num**3
+    print("cube of the number is:  ",cube)    
 
