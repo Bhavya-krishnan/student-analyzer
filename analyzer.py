@@ -13,9 +13,8 @@ def cube_calculate(num):
     print("cube of the number is:  ",cube)    
 def main():
     num=int(input("enter the number:  "))
-
     display(num)
     even_odd(num)
     square_calculate(num)
     cube_calculate(num)
-    
+main()    
